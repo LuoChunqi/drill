@@ -1,0 +1,14 @@
+C:\Users\86182\source\repos\drillOne\drillOne\bin\Debug\net8.0\drillOne.exe
+C:\Users\86182\source\repos\drillOne\drillOne\bin\Debug\net8.0\drillOne.deps.json
+C:\Users\86182\source\repos\drillOne\drillOne\bin\Debug\net8.0\drillOne.runtimeconfig.json
+C:\Users\86182\source\repos\drillOne\drillOne\bin\Debug\net8.0\drillOne.dll
+C:\Users\86182\source\repos\drillOne\drillOne\bin\Debug\net8.0\drillOne.pdb
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\drillOne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\drillOne.AssemblyInfoInputs.cache
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\drillOne.AssemblyInfo.cs
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\drillOne.csproj.CoreCompileInputs.cache
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\drillOne.dll
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\refint\drillOne.dll
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\drillOne.pdb
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\drillOne.genruntimeconfig.cache
+C:\Users\86182\source\repos\drillOne\drillOne\obj\Debug\net8.0\ref\drillOne.dll
